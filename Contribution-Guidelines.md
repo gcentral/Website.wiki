@@ -48,8 +48,6 @@ You can keep track of the [back-end](https://github.com/gcentral/Website/project
 
 ## OK, I want to start coding. What do I do?
 
-### Setup your environment
-
-(...)
+[Setting up your IDE](https://github.com/gcentral/Website/wiki/Setup-the-Development-Environment)
 
 
