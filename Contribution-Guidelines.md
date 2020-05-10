@@ -14,6 +14,8 @@ It's easy to do:
 2. Tell us about your idea. Here's an [example](https://github.com/gcentral/Website/issues/24).
 3. Assign it the "user story" label. This will help the developers classify the ideas into a [story board](https://github.com/gcentral/Website/projects/1).
 
+![Assign Label to Issue](https://github.com/gcentral/Website/blob/feature/wiki/wiki/images/GCentral-Add%20Label.png)
+
 ### Help prioritize features by commenting on other people's user stories
 When you comment on specific user stories, you're showing the community that you care about this issue. The more activity on an issue, the more likely it is to float to the surface and get implemented.
 
