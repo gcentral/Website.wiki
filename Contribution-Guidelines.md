@@ -23,7 +23,7 @@ You can help by turning those ideas into concrete actions.
 
 As a simple example, we turned this [story](https://github.com/gcentral/Website/issues/24) into an [action](https://github.com/gcentral/Website/issues/25).
 
-(upload image of example)
+![Create Feature from User Story](https://github.com/gcentral/Website/blob/feature/wiki/wiki/images/GCentral-ConvertToFeature.png)
 
 When you create a feature request, please try to assign it an appropriate label. For example, it could be a back-end, or front-end enhancement.
 
