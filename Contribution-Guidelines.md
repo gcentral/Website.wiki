@@ -44,8 +44,4 @@ You can keep track of the [back-end](https://github.com/gcentral/Website/project
 
 (...)
 
-### Follow our workflow to submit your code
-* gitflow
-* pull requests
-* code reviews
 
