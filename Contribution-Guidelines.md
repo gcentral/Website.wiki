@@ -18,8 +18,10 @@ It's easy to do:
 When you comment on specific user stories, you're showing the community that you care about this issue. The more activity on an issue, the more likely it is to float to the surface and get implemented.
 
 ## Transform user stories into concrete action 
-(feature requests, tasks) -- describe how to do that, give example 
+We can't code from user stories. They're great to give us an overall sense of where we want to go, and maybe prioritize the efforts, but we need to create feature requests to start working. 
+You can help by turning those ideas into concrete actions. 
 
+(upload image of example)
 
 ## Report or Fix bugs
 Finding bugs, describing them clearly and fixing them are very important.
