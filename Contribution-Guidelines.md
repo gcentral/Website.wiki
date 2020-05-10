@@ -1,5 +1,3 @@
-(intro)
-
 # Where to start
 There are many ways you can help GCentral. You think you're "not good enough" to lend a hand? This is nonsense. Our community only needs passionate people to be successful. Whether you are a end-user that can tell the community how you think GCentral can help solve problems, or you'd like to actively contribute to its development, there is a place for everyone's contributions. 
 
