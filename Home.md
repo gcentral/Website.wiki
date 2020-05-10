@@ -11,9 +11,7 @@ Thank you for giving your time and passion!
 # How to contribute
 
 Read it directly on [GCentral](https://www.gcentral.org/support/collaborate)
-
-
-# Contribution Guidelines
+or browse this section: [Contribution Guidelines](https://github.com/gcentral/Website/wiki/Contribution-Guidelines)
 
 
 
