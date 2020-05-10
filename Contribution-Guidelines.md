@@ -5,7 +5,7 @@ There are many ways you can help GCentral. You think you're "not good enough" to
 
 ## Tell us what you would like GCentral to do for you
 One of GCentral's mission is to help you find the LabVIEW resources that already exist out there.
-You can directly contribute to this endeavour by articulating those needs in words or by commenting on other peoples's suggestions. We classify this type of contributions as "**User Stories**".
+You can directly contribute to this endeavour by articulating those needs in words or by commenting on other peoples's suggestions. We classify this type of contributions as **User Stories**.
 
 Before we start coding, we'd like to prioritize what features make the most sense for the community. The user stories are transformed into concrete **feature requests.** 
 
@@ -25,14 +25,14 @@ When you comment on specific user stories, you're showing the community that you
 
 ## Report or Fix bugs
 Finding bugs, describing them clearly and fixing them are very important.
-If you want to get dirty into the code, please use a workflow compatible with this one. (add new page to describe contribution workflow)
+If you want to get dirty into the code, please use a [workflow](https://github.com/gcentral/Website/wiki/Contribution-Workflow) compatible with ours.
 
 ### Find a bug to fix
 There is no priority to bug fixes. All bugs need to be fixed. You can start with the ones that bother you the most, but you can also look [on this board](https://github.com/gcentral/Website/projects/2) to see what are the highest priority bugs for the community.
 
 ## Implement features on the back-end or the front-end
 You want to code new features? Sure, we have that too!
-Just like bug fixing, please use a workflow compatible with this one. (link to workflow page)
+Just like bug fixing, please use a [workflow](https://github.com/gcentral/Website/wiki/Contribution-Workflow) compatible with GCentral's.
 You can keep track of the [back-end](https://github.com/gcentral/Website/projects/4) and [front-end](https://github.com/gcentral/Website/projects/3) features and tasks on their respective "projects".
 
 
