@@ -25,6 +25,8 @@ As a simple example, we turned this [story](https://github.com/gcentral/Website/
 
 (upload image of example)
 
+When you create a feature request, please try to assign it an appropriate label. For example, it could be a back-end, or front-end enhancement.
+
 ## Report or Fix bugs
 Finding bugs, describing them clearly and fixing them are very important.
 If you want to get dirty into the code, please use a [workflow](https://github.com/gcentral/Website/wiki/Contribution-Workflow) compatible with ours.
