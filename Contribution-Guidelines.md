@@ -17,9 +17,9 @@ It's easy to do:
 ### Help prioritize features by commenting on other people's user stories
 When you comment on specific user stories, you're showing the community that you care about this issue. The more activity on an issue, the more likely it is to float to the surface and get implemented.
 
-## Transform user stories into concrete action 
+## Transform a user story into concrete action(s) 
 We can't code from user stories. They're great to give us an overall sense of where we want to go, and maybe prioritize the efforts, but we need to create feature requests to start working. 
-You can help by turning those ideas into concrete actions. 
+You can help by turning those ideas into concrete actions. A single user story can develop into one or more features.
 
 As a simple example, we turned this [story](https://github.com/gcentral/Website/issues/24) into an [action](https://github.com/gcentral/Website/issues/25).
 
