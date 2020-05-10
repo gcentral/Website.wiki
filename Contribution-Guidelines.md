@@ -2,7 +2,7 @@
 There are many ways you can help GCentral. You think you're "not good enough" to lend a hand? This is nonsense. Our community only needs passionate people to be successful. Whether you are a end-user that can tell the community how you think GCentral can help solve problems, or you'd like to actively contribute to its development, there is a place for everyone's contributions. 
 
 ## Tell us what you would like GCentral to do for you
-One of GCentral's mission is to help you find the LabVIEW resources that already exist out there.
+GCentral's mission is to bring down barriers to collaboration between LabVIEW developers. The simplest way to achieve that is to help you easily find the LabVIEW resources that already exist out there.
 You can directly contribute to this endeavour by articulating those needs in words or by commenting on other peoples's suggestions. We classify this type of contributions as **User Stories**.
 
 Before we start coding, we'd like to prioritize what features make the most sense for the community. The user stories are transformed into concrete **feature requests.** 
