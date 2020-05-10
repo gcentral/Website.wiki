@@ -1,1 +1,51 @@
-(under construction)
+(intro)
+
+# Where to start
+There are many ways you can help GCentral. You think you're "not good enough" to lend a hand? This is nonsense. Our community only needs passionate people to be successful. Whether you are a end-user that can tell the community how you think GCentral can help solve problems, or you'd like to actively contribute to its development, there is a place for everyone's contributions. 
+
+## Tell us what you would like GCentral to do for you
+One of GCentral's mission is to help you find the LabVIEW resources that already exist out there.
+You can directly contribute to this endeavour by articulating those needs in words or by commenting on other peoples's suggestions. We classify this type of contributions as "**User Stories**".
+
+Before we start coding, we'd like to prioritize what features make the most sense for the community. The user stories are transformed into concrete **feature requests.** 
+
+### Tell the community about your use cases
+Create issues and assign them the label "user story".
+It's easy to do: 
+1. Go the the "Issues" page and hit "New Issue".
+2. Tell us about your idea. Here's an [example](https://github.com/gcentral/Website/issues/24).
+3. Assign it the "user story" label. This will help the developers classify the ideas into a [story board](https://github.com/gcentral/Website/projects/1).
+
+### Help prioritize features by commenting on other people's user stories
+When you comment on specific user stories, you're showing the community that you care about this issue. The more activity on an issue, the more likely it is to float to the surface and get implemented.
+
+## Transform user stories into concrete action 
+(feature requests, tasks) -- describe how to do that, give example 
+
+
+## Report or Fix bugs
+Finding bugs, describing them clearly and fixing them are very important.
+If you want to get dirty into the code, please use a workflow compatible with this one. (add new page to describe contribution workflow)
+
+### Find a bug to fix
+There is no priority to bug fixes. All bugs need to be fixed. You can start with the ones that bother you the most, but you can also look [on this board](https://github.com/gcentral/Website/projects/2) to see what are the highest priority bugs for the community.
+
+## Implement features on the back-end or the front-end
+You want to code new features? Sure, we have that too!
+Just like bug fixing, please use a workflow compatible with this one. (link to workflow page)
+You can keep track of the [back-end](https://github.com/gcentral/Website/projects/4) and [front-end](https://github.com/gcentral/Website/projects/3) features and tasks on their respective "projects".
+
+
+
+
+## OK, I want to start coding. What do I do?
+
+### Setup your environment
+
+(...)
+
+### Follow our workflow to submit your code
+* gitflow
+* pull requests
+* code reviews
+
