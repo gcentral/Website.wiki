@@ -21,6 +21,8 @@ When you comment on specific user stories, you're showing the community that you
 We can't code from user stories. They're great to give us an overall sense of where we want to go, and maybe prioritize the efforts, but we need to create feature requests to start working. 
 You can help by turning those ideas into concrete actions. 
 
+As a simple example, we turned this [story](https://github.com/gcentral/Website/issues/24) into an [action](https://github.com/gcentral/Website/issues/25).
+
 (upload image of example)
 
 ## Report or Fix bugs
