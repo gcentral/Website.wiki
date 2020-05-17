@@ -1,9 +1,5 @@
 = Setup your environment=
 
-(under construction)
-
-For now, please refer to this guide: [https://www.gcentral.org/support/collaborate]
-
 The GCentral Indexer is currently written with '''LabVIEW NXG 4.0''' and '''LabVIEW 2019'''.  However, due to release of [https://www.ni.com/en-us/shop/labview/select-edition/labview-community-edition.html LabVIEW Community Edition] we will be upgrading to '''LabVIEW 2020 Community Edition''' and '''LabVIEW NXG 5.0 Community Edition''' soon.
 
 == Setting up a Virtual Machine (VM) ==
