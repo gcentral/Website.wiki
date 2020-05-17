@@ -8,10 +8,10 @@ The GCentral Indexer is currently written with '''LabVIEW NXG 4.0''' and '''LabV
 
 == Setting up a Virtual Machine (VM) ==
 
-We recommend you start by setting up a Virtual Machine first.  While using virtual machines isn't required,  Sam Taggart, CLA and LabVIEW Champion of [https://www.google.com/url?q=https%3A%2F%2Fautomatedenver.com%2F&sa=D&sntz=1&usg=AFQjCNGZADLhvGz-7Nvdv3b8ww3p9Egouw SAS] presents some good reasons you should:
+We recommend you start by setting up a Virtual Machine first.  While using virtual machines isn't required,  Sam Taggart, CLA and LabVIEW Champion of [https://www.sasworkshops.com/w SAS] presents some good reasons you should:
 
-*[https://www.google.com/url?q=https%3A%2F%2Fautomatedenver.com%2Fusing-virtual-machines-part-1%2F&sa=D&sntz=1&usg=AFQjCNFU-2PYiVmY4V-_PyFfQm1WV9IBTw Using Virtual Machines Part 1]
-*[https://www.google.com/url?q=https%3A%2F%2Fautomatedenver.com%2Fusing-virtual-machines-part-2%2F&sa=D&sntz=1&usg=AFQjCNHBWo72_d3yF0RYON2ItlC4USAF4gUsing Using Virtual Machines Part 2]
+*[https://www.sasworkshops.com/using-virtual-machines-part-1/ Using Virtual Machines Part 1]
+*[https://www.sasworkshops.com/using-virtual-machines-part-2/ Using Virtual Machines Part 2]
 
 Setup depends on the Virtualization software you choose.  As Sam stated the two major virtualization technologies are:
 *[https://www.vmware.com/ VMWare]
@@ -19,7 +19,7 @@ Setup depends on the Virtualization software you choose.  As Sam stated the two 
 *:''The free version is available for non-commercial, personal and home use. We also encourage students and non-profit organizations to benefit from this offering.''
 **[https://www.vmware.com/support/ws5/doc/ws_newguest_setup_simple_steps.html Download & Install]
 **[https://www.vmware.com/support/ws5/doc/ws_newguest_setup_simple_steps.html Setup Instruction]
-
+<br>
 *[https://www.virtualbox.org/ Oracle VM VirtualBox]
 *:[https://www.virtualbox.org/wiki/Contributor_information VirtualBox]
 *:''VirtualBox is a general-purpose full virtualizer for x86 hardware, targeted at server, desktop and embedded use. VirtualBox is free, open source software.''
