@@ -42,7 +42,7 @@ Be sure to consider what software you want installed on your base VM.  If you wa
 
 To contribute to the GCentral Indexer at a minimum you will need:
 
-#[https://www.ni.com/en-us/support/downloads/software-products/download.labview-nxg.html#329480 LabVIEW NXG 4.0]([https://www.ni.com/en-us/support/downloads/software-products/download.labview-nxg-community.html#342195 LabVIEW NXG 5.0 Community Edition])
+#[https://www.ni.com/en-us/support/downloads/software-products/download.labview-nxg.html#329480 LabVIEW NXG 4.0] ([https://www.ni.com/en-us/support/downloads/software-products/download.labview-nxg-community.html#342195 LabVIEW NXG 5.0 Community Edition])
 #[https://www.ni.com/en-us/support/downloads/software-products/download.labview.html#329059 LabVIEW 2019] ([https://www.ni.com/en-us/support/downloads/software-products/download.labview-community.html#343639 LabVIEW 2020 Community Edition])
 #[https://gitforwindows.org/ Git for Windows]
 
@@ -50,3 +50,37 @@ Other software suggestions include:
 
 *[https://sourcetreeapp.com/?v=win SourceTree (Git Client GUI, easier than Git Commands)]
 *Chrome, Firefox, Opera, etc. (If you don't like I.E. or Edge)
+
+== Getting the GCentral Repository ==
+If you are new to Git for source code control and chose to use SourceTree (and I recommend you do) here is some help getting SourceTree set up and connected to the GCentral repository.
+
+# Open the GCentral GitHub repo in a browser.  The repository is located on GitHub at:  https://github.com/gcentral/Website
+# Fork the repo to your own account:
+
+#:[https://help.github.com/en/enterprise/2.13/user/articles/fork-a-repo Read this GitHub article] to understand the importance of forking a branch.
+
+# Copy the URL to your new fork of the repo:
+
+# Open Source Tree
+
+# Select '''File-->Clone / New...'''
+
+# Paste the repo URL.
+
+# Set your local code directory on your hard drive.
+
+# Click Clone.
+
+# Wait until the cloning is complete.  You now have a copy of the repo locally on your computer.
+
+== Getting All Dependencies ==
+In order to install dependencies, a Vi Package Manager Configuration file  "Dependencies.vipc" is located in the LV WebServices directory.   Open it with [https://www.vipm.io/ VI Package Manager] to install all of the dependencies.
+
+== Tour of the Source Code ==
+The indexer for the GCentral Website consists of two projects:
+
+# The NXG WebApp
+# The LV WebServices
+
+== Okay, I'm all set up! What's the process to contribute? ==
+[[Contribution Workflow]]
