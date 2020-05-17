@@ -57,15 +57,23 @@ If you are new to Git for source code control and chose to use SourceTree (and I
 # Open the GCentral GitHub repo in a browser.  The repository is located on GitHub at:  https://github.com/gcentral/Website
 # Fork the repo to your own account:
 
+#:[[https://github.com/gcentral/Website/blob/feature/wiki/wiki/images/Step 2 Fork the Repo.png|Fork the Repo]]
+
 #:[https://help.github.com/en/enterprise/2.13/user/articles/fork-a-repo Read this GitHub article] to understand the importance of forking a branch.
 
 # Copy the URL to your new fork of the repo:
+
+#:[[https://github.com/gcentral/Website/blob/feature/wiki/wiki/images/Step 3 Copy the URL to the Repo.png|Get Repo URL]]
 
 # Open Source Tree
 
 # Select '''File-->Clone / New...'''
 
+#:[[https://github.com/gcentral/Website/blob/feature/wiki/wiki/images/Step 5 Select Clone.png|Select Clone]]
+
 # Paste the repo URL.
+
+#:[[https://github.com/gcentral/Website/blob/feature/wiki/wiki/images/Step 6 Clone the repo.png|Clone the Repo]]
 
 # Set your local code directory on your hard drive.
 
