@@ -1,10 +1,18 @@
+> [Setting up a Virtual Machine (VM)](#setting-up-a-virtual-machine)
+> 
+> [Software to Install](#software-to-install)
+> 
+> [Getting the GCentral Source](#getting-the-gcentral-source)
+> 
+> [Configuring the Development Server](#configuring-the-development-server)
+
 # Setup your environment
 
 The GCentral Package Website & API is currently written in PHP with [Symfony](https://symfony.com) with website frontend developed with [VueJS](https://vuejs.org). A LabVIEW wrapper for the APIs is in development with other languages planned for the future.
 
-## Setting up a Virtual Machine (VM)
+## Setting up a Virtual Machine
 
-We recommend you start by setting up a Virtual Machine first.  While using virtual machines isn't required,  Sam Taggart, CLA and LabVIEW Champion of [SAS](https://www.sasworkshops.com/w) presents some good reasons you should:
+We recommend you start by setting up a Virtual Machine (VM) first.  While using virtual machines isn't required,  Sam Taggart, CLA and LabVIEW Champion of [SAS](https://www.sasworkshops.com/w) presents some good reasons you should:
 
 * [Using Virtual Machines Part 1](https://www.sasworkshops.com/using-virtual-machines-part-1/)
 * [Using Virtual Machines Part 2](https://www.sasworkshops.com/using-virtual-machines-part-2/)
