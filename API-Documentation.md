@@ -1,0 +1,3 @@
+OpenAPI specification format is provided for the exposed APIs and the Swagger UI is embedded directly in the website to view the specification.
+
+You can view the current development version of the API specification at [test.gcentral.org/swagger](https://test.gcentral.org/swagger) which lists all the applicable JSON formats for requests and responses, which endpoints are available, and even allows running test requests against the API.
