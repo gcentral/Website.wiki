@@ -14,6 +14,8 @@ Head to the [Contribution Guidelines](https://github.com/gcentral/Website/wiki/C
 
 If you want to get started developing you can head to [Setting up a development environment](https://github.com/gcentral/Website/wiki/Setup-the-Development-Environment).
 
+For documentation on the API endpoints if you're helping develop the backend or developing a tool that utilizes the API check out the [API Specification](https://github.com/gcentral/Website/wiki/API-Documentation).
+
 
 
 
