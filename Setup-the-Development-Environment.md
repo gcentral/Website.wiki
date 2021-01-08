@@ -51,7 +51,6 @@ We'll also be posting videos to YouTube to help guide you through the setup proc
 ### Minimum Software
 * [Git for Windows](https://gitforwindows.org)
   * You may also want to use a graphical interface for Git such as [SourceTree](https://sourcetreeapp.com), [GitKraken](https://www.gitkraken.com/), [TortoiseGit](https://tortoisegit.org/), etc.
-  * We'll be providing instructions using SourceTree though you're free to use your tool of choice.
 * [VS Code](https://code.visualstudio.com) *or your text editor / IDE of choice*
   * VS Code is a full-featured lightweight IDE for working with a variety of languages and also provides a plethora of plugins to make development easier.
   * If using VS Code you'll want the following extensions for working with this project:
@@ -60,14 +59,7 @@ We'll also be posting videos to YouTube to help guide you through the setup proc
     * `whatwedo.twig` - Twig template engine formatting & tools
     * `octref.vetur` - VueJS development tools, particularly for single-file components
 
-* [XAMPP](https://www.apachefriends.org)
-  * A web server stack using Apache, PHP, & MariaDB used for development testing in your local environment.
-  * Detailed setup instructions for the web server are detailed below after the source code has been cloned.
-* [Composer](https://getcomposer.org/)
-  * Composer is a package manager for PHP libraries used in this project.
-* [npm / Node.js](https://nodejs.org)
-  * npm is used to manage JavaScript dependencies and Node.js is used to build the Vue components.
-  * npm is included in the Node.js install.
+_Note: The webserver and associated tooling for testing the website locally during development is now managed by our automated setup script described below!_
 
 ### API Wrapper Development Software
 These downloads are necessary to help contribute to the various wrappers for the GCentral APIs
@@ -101,3 +93,5 @@ Select `File`--->`Clone / New...`
 
 
 ## Configuring the development server
+To enable generating the Vue and JavaScript assets as well as run a webserver locally for testing all you need to do is run the `setup-dev.bat` file in the `web` folder of the repository. Once that's done run the `serve.bat` file to start the web server for local testing. Here's an example of forking, cloning, and setting up the development environment:
+[![GCentral Development Setup Video](https://img.youtube.com/vi/wMCQz-wgR9I/0.jpg)](https://www.youtube.com/watch?v=wMCQz-wgR9I)
